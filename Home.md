@@ -40,8 +40,9 @@ Value Provided:
 It was created by Vira Chesnokova, a Product Manager, as part of a portfolio project under the vibe coding philosophy.
 The project uses simple front-end technologies, no backend storage, and prioritizes user anonymity.
 
-Code and logic written using vanilla JS, HTML, and CSS
-Airtable is used as db
-✨ Built with ChatGPT
 
+***
+* Code and logic written using vanilla JS, HTML, and CSS
+* Airtable is used as db
+* ✨ Built with ChatGPT
 
