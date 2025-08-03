@@ -38,3 +38,14 @@ To avoid overwhelming the database with requests:
 
 ### Token Management
 * Stored sensitive token logic in a separate file for better modularity and security hygiene.
+
+### Asynchronous Collaboration
+* The app is built so two people can act independently without needing to be online at the same moment.
+
+### Race Conditions and Partial State
+Added logic to ensure:
+* No duplicate entries
+* No premature data reveals
+* Safe refreshes using UUID + localStorage
+
+### Modular Code Structure
