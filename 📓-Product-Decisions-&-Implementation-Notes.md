@@ -49,3 +49,5 @@ Added logic to ensure:
 * Safe refreshes using UUID + localStorage
 
 ### Modular Code Structure
+
+### Responsive Layout for Mobile
