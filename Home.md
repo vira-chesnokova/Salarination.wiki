@@ -24,6 +24,7 @@ Establish transparent salary expectations without either party anchoring the oth
 ## 🎯 Purpose
 * Demonstrate practical Product Thinking through a real, user-facing solution.
 * Explore lightweight tech stacks for MVPs.
+* Demonstrate the ability to rapidly build simple, real tools using ChatGPT as a coding assistant (time spent: 3.5 hours)
 
 ## 🛠 Features
 * Anonymous salary submission form.
@@ -40,9 +41,8 @@ Establish transparent salary expectations without either party anchoring the oth
 It was created by Vira Chesnokova, a Product Manager, as part of a portfolio project under the vibe coding philosophy.
 The project uses simple front-end technologies, no backend storage, and prioritizes user anonymity.
 
-
 ***
 * Code and logic written using vanilla JS, HTML, and CSS
 * Airtable is used as db
-* ✨ Built with ChatGPT
+* 🤖 Built with ChatGPT
 
