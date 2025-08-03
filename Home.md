@@ -4,9 +4,9 @@
 This project is a lightweight, anonymous salary submission tool designed for transparency and data sharing without compromising user privacy
 
 ## ✅ Use Case: Creating a fair, bias-free salary conversation during the first screening call
-Goal:
-### Establish transparent salary expectations without either party anchoring the other unfairly
-Scenario:
+### Goal:
+Establish transparent salary expectations without either party anchoring the other unfairly
+### Scenario:
 1. A Talent Partner is preparing for an intro call with a promising Candidate for a mid-senior Product Manager role.
 2. Both want to be transparent about salary — but also don’t want to be the first to name a number and risk anchoring the conversation poorly.
 3. The Talent Partner shares a link to the Anonymous Salary Tool.
@@ -15,7 +15,7 @@ Scenario:
 6. This enables a neutral, data-informed starting point for the conversation — one based on market realities, not negotiation tactics.
 7. If ranges align, the conversation continues with more trust and clarity. If not, they can part ways early, saving time and energy.
 
-Value Provided:
+### Value Provided:
 * Reduces the awkwardness and power imbalance in early salary talks
 * Helps avoid lowballing or over-promising
 * Builds trust through shared transparency
