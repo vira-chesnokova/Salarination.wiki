@@ -43,7 +43,7 @@ The project uses simple front-end technologies, no backend storage, and prioriti
 
 ***
 * Code and logic written using vanilla JS, HTML, and CSS
-* Airtable is used as db
+* Built with Firebase db
 * 🤖 Built with ChatGPT
 
 🧪 Try the app here → [Launch Anonymous Salary Tool](https://blueviolet-rail-310845.hostingersite.com/)
