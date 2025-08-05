@@ -48,6 +48,9 @@ Added logic to ensure:
 * No premature data reveals
 * Safe refreshes using UUID + localStorage
 
+### Firebase db
+I initially built the app using Airtable as the database, but due to the polling mechanism, I quickly hit the free API call limit — so I replaced Airtable with Firebase
+
 ### Modular Code Structure
 
 ### Responsive Layout for Mobile
